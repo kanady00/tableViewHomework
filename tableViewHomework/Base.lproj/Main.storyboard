@@ -91,7 +91,13 @@
                             <outlet property="delegate" destination="W6c-h9-rJa" id="ZQG-CM-NTk"/>
                         </connections>
                     </tableView>
-                    <navigationItem key="navigationItem" id="Nfm-AM-LLC"/>
+                    <navigationItem key="navigationItem" id="Nfm-AM-LLC">
+                        <barButtonItem key="rightBarButtonItem" image="plus" catalog="system" id="Ap3-y1-GOl">
+                            <connections>
+                                <action selector="plus:" destination="W6c-h9-rJa" id="sCD-GY-Fcc"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
                 </tableViewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="qad-np-DSf" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
@@ -117,6 +123,7 @@
         </scene>
     </scenes>
     <resources>
+        <image name="plus" catalog="system" width="128" height="113"/>
         <systemColor name="systemBackgroundColor">
             <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
         </systemColor>
